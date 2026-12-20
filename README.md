@@ -6,7 +6,7 @@ What I find most rewarding about software engineering, is the freedom to give st
 
 I've always been **fascinated** by the underlying **patterns** that connect seemingly unrelated ideas. This fascination shapes the way I approach software engineering and programming in general. I enjoy breaking complex problems down into their fundamental components, understanding their interrelations and bringing them together into modular and extensible systems. The same mindset guides me in _mathematics_, _artificial intelligence_ and _computational art_.
 
-My long-term **ambition**, is to design systems that combine practical usefulness with architectural elegance.
+My long-term **ambition**, is to design systems that combine **practical usefulness** with **architectural elegance**.
 
 ## Technical Skills
 
